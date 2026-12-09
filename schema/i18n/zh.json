@@ -1,0 +1,8 @@
+{
+  "plugin.cloudruevolution-dns.name": "Cloud.ru Evolution",
+  "plugin.cloudruevolution-dns.description": "通过 Cloud.ru Evolution 完成 ACME DNS-01 验证。",
+  "plugin.cloudruevolution-dns.access.keyId": "密钥 ID",
+  "plugin.cloudruevolution-dns.access.secret": "密钥",
+  "plugin.cloudruevolution-dns.access.projectId": "项目 ID",
+  "plugin.cloudruevolution-dns.config.httpTimeout": "HTTP 超时"
+}

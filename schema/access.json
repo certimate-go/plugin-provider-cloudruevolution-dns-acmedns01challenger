@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cloudruevolution-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "keyId",
+        "valueType": "text",
+        "labelKey": "plugin.cloudruevolution-dns.access.keyId",
+        "required": true
+      },
+      {
+        "name": "secret",
+        "valueType": "secret",
+        "labelKey": "plugin.cloudruevolution-dns.access.secret",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.cloudruevolution-dns.access.projectId",
+        "required": true
+      }
+    ]
+  }
+}

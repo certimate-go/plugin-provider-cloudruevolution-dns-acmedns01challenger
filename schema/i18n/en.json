@@ -1,0 +1,8 @@
+{
+  "plugin.cloudruevolution-dns.name": "Cloud.ru Evolution",
+  "plugin.cloudruevolution-dns.description": "ACME DNS-01 via Cloud.ru Evolution.",
+  "plugin.cloudruevolution-dns.access.keyId": "IAM API key ID",
+  "plugin.cloudruevolution-dns.access.secret": "IAM API key secret",
+  "plugin.cloudruevolution-dns.access.projectId": "Cloud.ru project UUID",
+  "plugin.cloudruevolution-dns.config.httpTimeout": "API request timeout in seconds"
+}

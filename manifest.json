@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "cloudruevolution-dns",
+  "access_provider_type": "cloudruevolution-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "cloudruevolution-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.cloudruevolution-dns.name",
+  "description": "ACME DNS-01 via Cloud.ru Evolution."
+}
